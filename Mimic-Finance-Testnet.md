@@ -1,4 +1,4 @@
-## Mimic Finance on Ethereum Testnet (Kovan)
+## Ethereum Testnet (Kovan)
 
 https://mimic-kovan.kmutt.me
 
